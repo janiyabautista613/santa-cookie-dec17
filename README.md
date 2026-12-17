@@ -1,8 +1,8 @@
 # Santa's Cookie Note
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](main.py)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff69b4.svg)](https://make.fun/c/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2)
+[![make.fun bounty](https://make.fun/badge/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2.svg)](https://make.fun/competitions/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2)
+[![make.fun rank](https://make.fun/badge/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2/janiyabautista613/santa-cookie-dec17/rank.svg)](https://make.fun/competitions/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2)
+[![make.fun reward](https://make.fun/badge/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2/janiyabautista613/santa-cookie-dec17/reward.svg)](https://make.fun/competitions/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2)
 
 Entry for the make.fun bounty
 [Write Santa's Cookie Note in Exactly 12 Words](https://make.fun/c/u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2):
